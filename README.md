@@ -1,4 +1,4 @@
-# Multi-Agent Marketing Pipeline
+# Marketing Multi-Agent Pipeline
 
 An AI pipeline that automates social media content creation for small
 businesses — from picking a relevant product photo, to writing a caption,
@@ -126,7 +126,7 @@ main.py              CLI entry point / usage example
 
 ```bash
 git clone <repo-url>
-cd Multi-Agent-Marketing-Pipeline
+cd marketing-multi-agent-pipeline
 pip install -r requirements.txt
 cp .env.example .env
 ```
