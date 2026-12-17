@@ -1,0 +1,40 @@
+client_id: "client_x"
+client_name: "Example Brand"
+secteur: "commerce_local"
+
+mission: >
+  Proposer des produits de qualite et un service attentionne, adaptes aux
+  besoins quotidiens de nos clients.
+
+vision: >
+  Devenir une marque de reference dans notre domaine, proche de sa
+  communaute et ouverte a l'innovation.
+
+objectifs_marketing:
+  - notoriete
+  - engagement
+  - storytelling
+  - mise_en_avant_du_savoir_faire
+  - promotion_directe
+
+tone_of_voice: "chaleureux, clair, accessible, jamais corporate"
+
+# Language the captions (Agent4) should be written in. Free text, passed
+# straight into the generation prompt -- defaults to "francais" in code
+# if a client's profile omits it.
+language: "francais"
+
+visual_style:
+  color_palette: ["#1F3A5F", "#F2A541", "#F7F7F2"]
+  fonts: ["Montserrat", "Open Sans"]
+  logo_placement: "bottom-right"
+
+social_accounts:
+  facebook_page_id: "REPLACE_ME"
+  # Long-lived Facebook Page Access Token for this specific page (generate
+  # via Graph API Explorer -> exchange for a long-lived token -- see
+  # integrations/meta_api_client.py). Required for real publishing; falls
+  # back to the global META_ACCESS_TOKEN env var if left as REPLACE_ME/empty,
+  # which is only meant for local/single-client testing.
+  facebook_page_access_token: "REPLACE_ME"
+  instagram_business_id: "REPLACE_ME"

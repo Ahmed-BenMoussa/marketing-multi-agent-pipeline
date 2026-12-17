@@ -1,0 +1,40 @@
+langgraph>=0.2.0
+langgraph-checkpoint-sqlite>=1.0.0
+langchain-core>=0.3.0
+anthropic>=0.40.0
+pydantic>=2.0.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+pillow>=10.0.0
+requests>=2.31.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+python-dateutil>=2.9.0
+sendgrid>=6.11.0
+
+# --- Agent1 image labeling (hybrid CLIP + Gemini + Ollama vision) ---
+# torch/transformers are the CLIP zero-shot backend (integrations/clip_labeler.py).
+# CPU-only is fine for a small dataset; first run downloads ~600MB of weights.
+# Gemini and Ollama vision both go over plain `requests`, already listed above.
+torch>=2.2.0
+transformers>=4.40.0
+
+# --- Agent3 semantic ranking (free, local) ---
+sentence-transformers>=2.2.0
+
+# --- Google Calendar (Agent2 context + desktop app calendar view) ---
+# API-key auth against public calendars only, no OAuth needed.
+google-api-python-client>=2.130.0
+
+# --- Agent2 trend detection (free, no API key -- Google Trends) ---
+pytrends>=4.9.2
+apscheduler>=3.10.4
+
+# --- Agent5 fallback #2 (Gemini image gen has no usable free quota) ---
+# huggingface_hub, not plain `requests`: unlike Ollama/Gemini, HF's
+# text-to-image providers each use their own response shape (no standard
+# API across providers -- see integrations/huggingface_client.py), and
+# provider="auto" (only exposed by this client) is what lets us survive
+# a provider deprecating/dropping a model without our code breaking.
+huggingface_hub>=0.26.0
